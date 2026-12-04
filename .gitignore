@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+*.env
+# scan output can contain real resource names from your AWS account
+security-report*.md
+report*.md
+*findings*.json
